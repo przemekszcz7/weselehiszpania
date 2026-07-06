@@ -1,0 +1,6 @@
+{
+  "name": "Wesele w Hiszpanii",
+  "description": "Kompleksowa organizacja ślubów i wesel w słonecznej Hiszpanii. Ciepło Andaluzji, złoto zachodzącego słońca, biała architektura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
